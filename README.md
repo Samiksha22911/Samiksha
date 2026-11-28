@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Samiksha Sharma</h1>
 <h3 align="center">Frontend Developer | Open Source Enthusiast | AI Learner</h3>
 <p align="center">
-🎓 2nd Year B.Tech Student in Mathematics & Computing <br>
+🎓 3rd Year B.Tech Student in Mathematics & Computing <br>
 💻 Passionate about Web Development, Open Source, and AI/ML
 </p>
 
